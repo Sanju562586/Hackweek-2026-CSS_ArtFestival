@@ -13,6 +13,12 @@
   <!-- Pure CSS Tabs for Character Selection -->
   <input type="radio" name="art-gallery" id="tab-mario" checked hidden>
   <input type="radio" name="art-gallery" id="tab-pikachu" hidden>
+
+  <!-- Global Checkboxes for Accessories -->
+  <input type="checkbox" id="toggle-mario-mushroom" hidden>
+  <input type="checkbox" id="toggle-mario-star" hidden>
+  <input type="checkbox" id="toggle-pika-cap" hidden>
+  <input type="checkbox" id="toggle-pika-glasses" hidden>
   <div class="gallery-container">
     <!-- Header / Museum Controls -->
     <header class="gallery-header">
@@ -65,10 +71,48 @@
             <div class="mario-block">?</div>
           </div>
         </div>
+        <!-- Dressing Room Customizer Panel -->
+        <div class="dressing-room">
+          <h3 class="dr-title">DRESSING ROOM</h3>
+          <div class="dr-group">
+            <span class="dr-label">Buddies:</span>
+            <div class="dr-options">
+              <label for="toggle-mario-mushroom" class="dr-btn btn-mushroom">1-Up Mushroom</label>
+              <label for="toggle-mario-star" class="dr-btn btn-star">Starman</label>
+            </div>
+          </div>
+        </div>
 
         <div class="character-container mario-container">
+
           <div class="mario-shadow-floor"></div>
           
+          <!-- ACCESSORY: Super Mushroom -->
+          <div class="acc-mushroom">
+            <div class="mush-cap">
+              <div class="mush-spot m-s1"></div>
+              <div class="mush-spot m-s2"></div>
+              <div class="mush-spot m-s3"></div>
+            </div>
+            <div class="mush-face">
+              <div class="mush-eye e-l"></div>
+              <div class="mush-eye e-r"></div>
+            </div>
+          </div>
+
+          <!-- ACCESSORY: Starman -->
+          <div class="acc-starman">
+            <div class="star-point pt1"></div>
+            <div class="star-point pt2"></div>
+            <div class="star-point pt3"></div>
+            <div class="star-point pt4"></div>
+            <div class="star-point pt5"></div>
+            <div class="star-face">
+              <div class="star-eye e-l"></div>
+              <div class="star-eye e-r"></div>
+            </div>
+          </div>
+
           <!-- Mario Full-Body Wrapper -->
           <div class="mario-full">
             <!-- Head -->
@@ -146,10 +190,37 @@
           <div class="lightning-flash"></div>
           <div class="pokeball-bg"></div>
         </div>
+        <!-- Dressing Room Customizer Panel -->
+        <div class="dressing-room">
+          <h3 class="dr-title">DRESSING ROOM</h3>
+          <div class="dr-group">
+            <span class="dr-label">Style:</span>
+            <div class="dr-options">
+              <label for="toggle-pika-cap" class="dr-btn btn-cap">Ash's Cap</label>
+              <label for="toggle-pika-glasses" class="dr-btn btn-glasses">Cool Glasses</label>
+            </div>
+          </div>
+        </div>
 
         <div class="character-container pika-container">
+
           <!-- Pikachu Full Body Wrapper -->
           <div class="pikachu">
+            <!-- ACCESSORY: Ash's Cap -->
+            <div class="acc-ash-cap">
+              <div class="cap-brim"></div>
+              <div class="cap-top">
+                <div class="cap-logo"></div>
+              </div>
+            </div>
+
+            <!-- ACCESSORY: Squirtle Squad Glasses -->
+            <div class="acc-cool-glasses">
+              <div class="glass-lens gl-left"><div class="glass-shine"></div></div>
+              <div class="glass-bridge"></div>
+              <div class="glass-lens gl-right"><div class="glass-shine"></div></div>
+            </div>
+
             <!-- Ears -->
             <div class="pika-ear ear-left"></div>
             <div class="pika-ear ear-right"></div>
