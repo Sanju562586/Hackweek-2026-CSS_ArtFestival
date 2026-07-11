@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Art Festival - Character Showcase</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Pure CSS Tabs for Character Selection -->
+  <input type="radio" name="art-gallery" id="tab-mario" checked hidden>
+  <input type="radio" name="art-gallery" id="tab-pikachu" hidden>
+  <div class="gallery-container">
+    <!-- Header / Museum Controls -->
+    <header class="gallery-header">
+      <h1 class="gallery-title">CSS ART FESTIVAL</h1>
+      <p class="gallery-subtitle">100% Pure HTML & CSS Character Gallery</p>
+      
+      <nav class="gallery-nav">
+        <label for="tab-mario" class="nav-btn nav-mario">Mario</label>
+        <label for="tab-pikachu" class="nav-btn nav-pikachu">Pikachu</label>
+      </nav>
+    </header>
+
+    <!-- Main Exhibition Stage -->
+    <main class="exhibition-stage">
+      
+      <!-- ==========================================
+           Exhibit 2: Mario (Full Body)
+           ========================================== -->
+      <section class="exhibit exhibit-mario">
+        <!-- Mario World Sky & Ground Background -->
+        <div class="mario-bg">
+          <div class="mario-cloud mc1"></div>
+          <div class="mario-cloud mc2"></div>
+          <div class="mario-hills"></div>
+
+          <!-- Warp Pipe & Piranha Plant -->
+          <div class="warp-pipe">
+            <div class="piranha-plant">
+              <div class="piranha-head">
+                <div class="piranha-jaw-top">
+                  <div class="piranha-teeth"></div>
+                  <div class="piranha-spot ps1"></div>
+                  <div class="piranha-spot ps2"></div>
+                </div>
+                <div class="piranha-jaw-bottom">
+                  <div class="piranha-teeth"></div>
+                  <div class="piranha-spot ps3"></div>
+                </div>
+              </div>
+              <div class="piranha-stem">
+                <div class="piranha-leaf pl-left"></div>
+                <div class="piranha-leaf pl-right"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive ? Block & Coin -->
+          <div class="mario-block-container">
+            <div class="mario-coin"></div>
+            <div class="mario-block">?</div>
+          </div>
+        </div>
+
+        <div class="character-container mario-container">
+          <div class="mario-shadow-floor"></div>
+          
+          <!-- Mario Full-Body Wrapper -->
+          <div class="mario-full">
+            <!-- Head -->
+            <div class="mario-head">
+              <!-- Cap -->
+              <div class="mario-cap">
+                <div class="mario-cap-brim"></div>
+                <div class="mario-cap-emblem"></div>
+              </div>
+              <!-- Ears -->
+              <div class="mario-ear-l"></div>
+              <div class="mario-ear-r"></div>
+              <!-- Sideburns / Hair -->
+              <div class="mario-hair-l"></div>
+              <div class="mario-hair-r"></div>
+              <div class="mario-hair-back"></div>
+              <!-- Face Base -->
+              <div class="mario-face">
+                <!-- Eyes -->
+                <div class="mario-eye-l"><div class="mario-iris"></div></div>
+                <div class="mario-eye-r"><div class="mario-iris"></div></div>
+                <!-- Cheeks -->
+                <div class="mario-blush"></div>
+                <!-- Nose -->
+                <div class="mario-nose"></div>
+                <!-- Moustache -->
+                <div class="mario-moustache">
+                  <div class="mario-m-wing mw1"></div>
+                  <div class="mario-m-wing mw2"></div>
+                  <div class="mario-m-wing mw3"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Torso (Shirt, Overalls, Arms/Gloves) -->
+            <div class="mario-torso">
+              <!-- Overalls Pants Base -->
+              <div class="mario-overalls">
+                <!-- Straps -->
+                <div class="mario-strap strap-l">
+                  <div class="mario-button"></div>
+                </div>
+                <div class="mario-strap strap-r">
+                  <div class="mario-button"></div>
+                </div>
+              </div>
+              <!-- Arms (Red Shirt) & Gloves -->
+              <div class="mario-arm arm-l">
+                <div class="mario-glove glove-l"></div>
+              </div>
+              <div class="mario-arm arm-r">
+                <div class="mario-glove glove-r"></div>
+              </div>
+            </div>
+
+            <!-- Legs & Boots -->
+            <div class="mario-legs">
+              <div class="mario-leg leg-l">
+                <div class="mario-boot boot-l"></div>
+              </div>
+              <div class="mario-leg leg-r">
+                <div class="mario-boot boot-r"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!-- ==========================================
+           Exhibit 3: Pikachu (Electric Type Theme)
+           ========================================== -->
+      <section class="exhibit exhibit-pikachu">
+        <!-- Lightning Background -->
+        <div class="pikachu-bg">
+          <div class="lightning-flash"></div>
+          <div class="pokeball-bg"></div>
+        </div>
+
+        <div class="character-container pika-container">
+          <!-- Pikachu Full Body Wrapper -->
+          <div class="pikachu">
+            <!-- Ears -->
+            <div class="pika-ear ear-left"></div>
+            <div class="pika-ear ear-right"></div>
+            
+            <!-- Head -->
+            <div class="pika-head">
+              <div class="pika-eye eye-left"><div class="pika-sparkle"></div></div>
+              <div class="pika-eye eye-right"><div class="pika-sparkle"></div></div>
+              <div class="pika-cheek cheek-left"></div>
+              <div class="pika-cheek cheek-right"></div>
+              <div class="pika-nose"></div>
+              <div class="pika-mouth"></div>
+            </div>
+
+            <!-- Body -->
+            <div class="pika-body">
+              <div class="pika-arm arm-left"></div>
+              <div class="pika-arm arm-right"></div>
+              <div class="pika-foot foot-left"></div>
+              <div class="pika-foot foot-right"></div>
+              
+              <!-- Tail -->
+              <div class="pika-tail-wrapper">
+                <div class="pika-tail p1"></div>
+                <div class="pika-tail p2"></div>
+                <div class="pika-tail p3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
